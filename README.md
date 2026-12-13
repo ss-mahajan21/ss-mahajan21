@@ -5,10 +5,10 @@
   </a>
   <p><i>Building strong fundamentals in AI, Design, and systems with disciplined, long-term execution.</i></p>
 
-  <a href="http://www.linkedin.com/in/aryansuryavanshi">
+  <a href="https://www.linkedin.com/in/shweta-mahajan-a59188304/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:suryavanshiaryan58@gmail.com">
+  <a href="mailto:shweta.mahajan312@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
@@ -51,7 +51,7 @@ I am a software engineer focused on **first-principles thinking**. I prioritize 
 ### 📈 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SuryavanshiRN&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=0d1117&title_color=58A6FF&icon_color=F1F6F9&text_color=8B949E" height="150" alt="Aryan's Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=SuryavanshiRN&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=0d1117&title_color=58A6FF&icon_color=F1F6F9&text_color=8B949E" height="150" alt="Shweta's Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuryavanshiRN&layout=compact&theme=default&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=8B949E" height="150" alt="Top Languages" />
 </div>
 
