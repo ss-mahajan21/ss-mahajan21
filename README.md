@@ -17,7 +17,7 @@
 
 ### 🧐 About Me
 
-I am a software engineer focused on **first-principles thinking**. I prioritize deep conceptual mastery in **Data Structures & Algorithms** and **Machine Learning** over fleeting trends. My goal is to build robust, scalable systems and understand the architecture of Intelligence.
+Computer Science & Design Engineer passionate about **Software Development, Artificial Intelligence, and innovative problem-solving**. I enjoy transforming ideas into practical, user-centric applications by combining technology with creativity. Interested in **Machine Learning, Generative AI, and intelligent systems**, with a constant drive to learn, experiment, and build solutions that create real-world impact.
 
 ---
 
@@ -42,17 +42,12 @@ I am a software engineer focused on **first-principles thinking**. I prioritize 
 
 ### 🔭 Current Focus
 
-- 🧠 **Mastering DSA:** Solving complex algorithmic problems using patterns.
 - 🤖 **AI From Scratch:** Building ML models and understanding the math behind them (Calculus, Linear Algebra).
 - ⚙️ **Systems Engineering:** Exploring OS internals, backend architectures, and automation.
 
 ---
 
-### 📈 GitHub Stats
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SuryavanshiRN&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=0d1117&title_color=58A6FF&icon_color=F1F6F9&text_color=8B949E" height="150" alt="Shweta's Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuryavanshiRN&layout=compact&theme=default&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=8B949E" height="150" alt="Top Languages" />
 </div>
 
 <br/>
